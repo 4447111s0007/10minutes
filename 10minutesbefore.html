@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>10 minutes before the party</title>
+  <link href="https://fonts.googleapis.com/css2?family=EB+Garamond:wght@500&display=swap" rel="stylesheet">
+  <style>
+    body {
+      margin: 0;
+      padding: 0;
+      background: #fff;
+      overflow: auto;
+      font-family: 'EB Garamond', serif;
+    }
+    .container {
+      position: relative;
+      width: 1536px;
+      height: 960px;
+      background: #f8f8f8;
+    }
+    .line {
+      position: absolute;
+      font-size: 18px;
+      font-weight: 300;
+      opacity: 0;
+      transition: opacity 1.0s ease-out;
+    }
+    @keyframes dissolve {
+      0% {
+        opacity: 0;
+      }
+      100% {
+        opacity: 1;
+      }
+    }
+    .dissolve {
+      animation: dissolve 1.0s ease-out forwards;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div id="line1" class="line" style="top: 10px; left: 10px;">
+      10 minutes before the party
+    </div>
+    <div id="line2" class="line" style="top: 100px; left: 284px;">
+      S
+    </div>
+    <div id="line2b" class="line" style="top: 100px; left: 300px;">
+      i forgive u
+    </div>
+    <div id="line3" class="line" style="top: 130px; left: 367px;">
+      the best ive ever had
+    </div>
+    <div id="line4" class="line" style="top: 160px; left: 423px;">
+      id said no
+    </div>
+    <div id="line5" class="line" style="top: 190px; left: 488px;">
+      not sure if id meant it though
+    </div>
+    <div id="line6" class="line" style="top: 250px; left: 521px;">
+      10 minutes before the party
+    </div>
+    <div id="line7" class="line" style="top: 280px; left: 540px;">
+      rubbing the excess on my gums
+    </div>
+    <div id="line8" class="line" style="top: 310px; left: 549px;">
+      10 minutes before the party
+    </div>
+    <div id="line9" class="line" style="top: 340px; left: 561px;">
+      breathing me out of my body
+    </div>
+    <div id="line10" class="line" style="top: 400px; left: 546px;">
+      to all the men that touched me
+    </div>
+    <div id="line11" class="line" style="top: 430px; left: 530px;">
+      i love u
+    </div>
+    <div id="line12" class="line" style="top: 460px; left: 498px;">
+      i guess
+    </div>
+    <div id="line13" class="line" style="top: 520px; left: 462px;">
+      too scared
+    </div>
+    <div id="line13b" class="line" style="top: 520px; left: 537px;">
+      to cry
+    </div>
+    <div id="line14" class="line" style="top: 550px; left: 418px;">
+      just the c
+    </div>
+    <div id="line14b" class="line" style="top: 550px; left: 486px;">
+      of my spine
+    </div>
+    <div id="line15" class="line" style="top: 580px; left: 371px;">
+      n now
+    </div>
+    <div id="line15b" class="line" style="top: 580px; left: 420px;">
+      i cant even come
+    </div>
+    <div id="line15c" class="line" style="top: 580px; left: 540px;">
+      anymore
+    </div>
+  </div>
+
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const line1 = document.getElementById("line1");
+      const line2 = document.getElementById("line2");
+      const line2b = document.getElementById("line2b");
+      const line3 = document.getElementById("line3");
+      const line4 = document.getElementById("line4");
+      const line5 = document.getElementById("line5");
+      const line6 = document.getElementById("line6");
+      const line7 = document.getElementById("line7");
+      const line8 = document.getElementById("line8");
+      const line9 = document.getElementById("line9");
+      const line10 = document.getElementById("line10");
+      const line11 = document.getElementById("line11");
+      const line12 = document.getElementById("line12");
+      const line13 = document.getElementById("line13");
+      const line13b = document.getElementById("line13b");
+      const line14 = document.getElementById("line14");
+      const line14b = document.getElementById("line14b");
+      const line15 = document.getElementById("line15");
+      const line15b = document.getElementById("line15b");
+      const line15c = document.getElementById("line15c");
+
+      const allLines = [
+        line1, line2, line2b, line3, line4, line5, line6, line7, line8, line9, line10,
+        line11, line12, line13, line13b, line14, line14b, line15, line15b, line15c
+      ];
+
+      function fadeInLine(line, delay) {
+        setTimeout(() => {
+          line.style.opacity = "1";
+        }, delay);
+      }
+
+      // Apply dissolve animation
+      fadeInLine(line1, 1500);
+      fadeInLine(line2, 3500);
+      fadeInLine(line2b, 5500);
+      fadeInLine(line3, 7700);
+      fadeInLine(line4, 9900);
+      fadeInLine(line5, 12000);
+      fadeInLine(line6, 15200);
+      fadeInLine(line7, 17400);
+      fadeInLine(line8, 19700);
+      fadeInLine(line9, 21900);
+      fadeInLine(line10, 25100);
+      fadeInLine(line11, 27500);
+      fadeInLine(line12, 29700);
+      fadeInLine(line13, 32700);
+      fadeInLine(line13b, 34700);
+      fadeInLine(line14, 36700);
+      fadeInLine(line14b, 38700);
+      fadeInLine(line15, 41200);
+      fadeInLine(line15b, 43000);
+      fadeInLine(line15c, 45200);
+
+      // New code for automatic disappearing lines
+      const lineGroups = [
+        ['line15', 'line15b', 'line15c'],
+        ['line14', 'line14b'],
+        ['line13', 'line13b'],
+        ['line12'],
+        ['line11'],
+        ['line10'],
+        ['line9'],
+        ['line8'],
+        ['line7'],
+        ['line6'],
+        ['line5'],
+        ['line4'],
+        ['line3'],
+        ['line2', 'line2b'],
+        ['line1']
+      ];
+
+      function dissolveGroup(group) {
+        group.forEach(lineId => {
+          const line = document.getElementById(lineId);
+          line.style.transition = 'opacity 0.5s ease-out';
+          line.style.opacity = '0';
+        });
+      }
+
+      function startDisappearing() {
+        let delay = 0;
+        lineGroups.forEach(group => {
+          setTimeout(() => {
+            dissolveGroup(group);
+          }, delay);
+          delay += 1000; // 1500ms interval between each group disappearance
+        });
+      }
+
+      // Start disappearing lines after the last line appears
+      setTimeout(startDisappearing, 48500);
+    });
+  </script>
+</body>
+</html>
